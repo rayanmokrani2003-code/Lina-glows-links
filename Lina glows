@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lina Glow's — Curated Skincare & Calm Essentials</title>
+  <style>
+    :root {
+      --bg: #0f0e0d;
+      --surface: #181615;
+      --surface-hover: #211e1c;
+      --border: #2c2825;
+      --text: #f5f1ed;
+      --muted: #a89f96;
+      --accent: #d9b89c;
+      --accent-text: #141210;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      padding: 24px 16px 48px;
+      display: flex;
+      justify-content: center;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 440px;
+    }
+
+    .disclosure {
+      font-size: 11.5px;
+      color: var(--muted);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 12px;
+      text-align: center;
+      margin-bottom: 24px;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 28px;
+    }
+
+    .avatar {
+      width: 72px;
+      height: 72px;
+      border-radius: 50%;
+      margin: 0 auto 12px;
+      background: linear-gradient(135deg, #2d2621, #191614);
+      border: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      font-size: 18px;
+    }
+
+    h1 {
+      font-size: 20px;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+    }
+
+    .subtitle {
+      font-size: 13.5px;
+      color: var(--muted);
+      margin-top: 6px;
+    }
+
+    .section-label {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--muted);
+      margin: 22px 0 10px 4px;
+    }
+
+    .card {
+      display: block;
+      text-decoration: none;
+      color: inherit;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px;
+      margin-bottom: 12px;
+      transition: background 0.18s ease, transform 0.18s ease, border-color 0.18s ease;
+    }
+
+    .card:hover,
+    .card:active {
+      background: var(--surface-hover);
+      border-color: var(--accent);
+      transform: translateY(-1px);
+    }
+
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 6px;
+    }
+
+    .tag {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--accent);
+      background: rgba(217, 184, 156, 0.12);
+      padding: 3px 8px;
+      border-radius: 999px;
+    }
+
+    .arrow {
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    .card h2 {
+      font-size: 15.5px;
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+
+    .card p {
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .cta {
+      display: inline-block;
+      margin-top: 12px;
+      font-size: 12.5px;
+      font-weight: 600;
+      background: var(--accent);
+      color: var(--accent-text);
+      padding: 7px 12px;
+      border-radius: 8px;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 32px;
+      font-size: 12px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <p class="disclosure">
+      Disclosure: As an Amazon Associate I earn from qualifying purchases.
+    </p>
+
+    <header>
+      <div class="avatar">LG</div>
+      <h1>Lina Glow's</h1>
+      <p class="subtitle">Healing cortisol-face &amp; hormonal skin — simple barrier-first staples.</p>
+    </header>
+
+    <div class="section-label">Skin Barrier &amp; Daily Care</div>
+
+    <a class="card" href="https://link.amazon/B04HvMLyo" target="_blank" rel="nofollow sponsored noopener">
+      <div class="card-top">
+        <span class="tag">Morning Routine</span>
+        <span class="arrow">↗</span>
+      </div>
+      <h2>CeraVe Cleanser</h2>
+      <p>Gentle daily facial wash designed to clean without stripping the skin barrier.</p>
+      <span class="cta">View on Amazon</span>
+    </a>
+
+    <a class="card" href="https://link.amazon/B0dKHAH03" target="_blank" rel="nofollow sponsored noopener">
+      <div class="card-top">
+        <span class="tag">Sensitive Skin</span>
+        <span class="arrow">↗</span>
+      </div>
+      <h2>La Roche-Posay Essential</h2>
+      <p>Targeted skincare support for sensitive, stressed, or blemish-prone skin.</p>
+      <span class="cta">View on Amazon</span>
+    </a>
+
+    <div class="section-label">Evening Reset &amp; Texture</div>
+
+    <a class="card" href="https://link.amazon/B06pcDLIh" target="_blank" rel="nofollow sponsored noopener">
+      <div class="card-top">
+        <span class="tag">Stress &amp; Sleep</span>
+        <span class="arrow">↗</span>
+      </div>
+      <h2>Magnesium Bis-Glycinate</h2>
+      <p>High-absorption evening magnesium for deeper rest and calmer stress balance.</p>
+      <span class="cta">View on Amazon</span>
+    </a>
+
+    <a class="card" href="https://link.amazon/B0i7bDbtd" target="_blank" rel="nofollow sponsored noopener">
+      <div class="card-top">
+        <span class="tag">Gentle Renewal</span>
+        <span class="arrow">↗</span>
+      </div>
+      <h2>CeraVe Gentle Retinol Serum</h2>
+      <p>Smooth, beginner-friendly retinol serum formulated to refine texture gently.</p>
+      <span class="cta">View on Amazon</span>
+    </a>
+
+    <footer>
+      @linaglows6 · @glows_lina
+    </footer>
+  </main>
+</body>
+</html>
