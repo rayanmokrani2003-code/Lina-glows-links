@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lina Glow's — Curated Skincare &amp; Calm Essentials</title>
+  <style>
+    :root {
+      --bg: #f8f5f0;
+      --surface: #ffffff;
+      --border: #e6dfd5;
+      --border-hover: #c59b76;
+      --text: #221d19;
+      --muted: #6e645c;
+      --sage: #4a6356;
+      --sage-soft: #ebf1ee;
+      --terracotta: #b87a56;
+      --terracotta-soft: #f7ede7;
+      --btn-bg: #221d19;
+      --btn-hover: #3a312a;
+      --btn-text: #faf7f2;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      padding: 20px 16px 56px;
+      display: flex;
+      justify-content: center;
+      min-height: 100vh;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 440px;
+    }
+
+    .disclosure {
+      font-size: 11px;
+      color: var(--muted);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 8px 12px;
+      text-align: center;
+      margin-bottom: 24px;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 28px;
+    }
+
+    .monogram-ring {
+      width: 82px;
+      height: 82px;
+      border-radius: 50%;
+      margin: 0 auto 14px;
+      padding: 4px;
+      background: linear-gradient(135deg, var(--terracotta), var(--sage));
+    }
+
+    .monogram {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      background: var(--surface);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 28px;
+      font-weight: 700;
+      font-style: italic;
+      color: var(--text);
+    }
+
+    h1 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 30px;
+      font-weight: 700;
+      line-height: 1.15;
+    }
+
+    .subtitle {
+      font-size: 13.5px;
+      color: var(--muted);
+      margin-top: 8px;
+      max-width: 34ch;
+      margin-inline: auto;
+    }
+
+    .pill-row {
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-top: 14px;
+    }
+
+    .hero-pill {
+      font-size: 11px;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--muted);
+    }
+
+    .section-header {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin: 26px 0 12px;
+    }
+
+    .section-header span {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.13em;
+      color: var(--sage);
+      white-space: nowrap;
+    }
+
+    .section-header::after {
+      content: "";
+      height: 1px;
+      flex: 1;
+      background: var(--border);
+    }
+
+    .card {
+      display: block;
+      text-decoration: none;
+      color: inherit;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 16px;
+      margin-bottom: 14px;
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+
+    .card:hover,
+    .card:active {
+      border-color: var(--border-hover);
+      transform: translateY(-2px);
+    }
+
+    .card-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+    }
+
+    .icon-box {
+      width: 48px;
+      height: 48px;
+      border-radius: 14px;
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .icon-sage {
+      background: var(--sage-soft);
+      color: var(--sage);
+    }
+
+    .icon-terra {
+      background: var(--terracotta-soft);
+      color: var(--terracotta);
+    }
+
+    .card-body {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 10.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      padding: 2px 8px;
+      border-radius: 6px;
+      margin-bottom: 6px;
+    }
+
+    .badge-sage {
+      background: var(--sage-soft);
+      color: var(--sage);
+    }
+
+    .badge-terra {
+      background: var(--terracotta-soft);
+      color: var(--terracotta);
+    }
+
+    .card h2 {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 4px;
+    }
+
+    .card p {
+      font-size: 13px;
+      color: var(--muted);
+      line-height: 1.45;
+    }
+
+    .card-footer {
+      margin-top: 14px;
+      padding-top: 12px;
+      border-top: 1px dashed var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .best-for {
+      font-size: 11.5px;
+      color: var(--muted);
+    }
+
+    .best-for strong {
+      color: var(--text);
+      font-weight: 600;
+    }
+
+    .cta {
+      font-size: 12px;
+      font-weight: 600;
+      background: var(--btn-bg);
+      color: var(--btn-text);
+      padding: 7px 13px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .card:hover .cta {
+      background: var(--btn-hover);
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 34px;
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    footer strong {
+      color: var(--text);
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <p class="disclosure">
+      Disclosure: As an Amazon Associate I earn from qualifying purchases.
+    </p>
+
+    <header>
+      <div class="monogram-ring">
+        <div class="monogram">LG</div>
+      </div>
+      <h1>Lina Glow’s</h1>
+      <p class="subtitle">Healing cortisol-face &amp; hormonal skin through barrier-first care and calmer evenings.</p>
+      <div class="pill-row">
+        <span class="hero-pill">Barrier Repair</span>
+        <span class="hero-pill">Sensitive Skin</span>
+        <span class="hero-pill">Evening Reset</span>
+      </div>
+    </header>
+
+    <div class="section-header">
+      <span>Daily Skin Barrier</span>
+    </div>
+
+    <a class="card" href="https://link.amazon/B04HvMLyo" target="_blank" rel="nofollow sponsored noopener">
+      <div class="card-row">
+        <div class="icon-box icon-sage" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/>
+          </svg>
+        </div>
+        <div class="card-body">
+          <span class="badge badge-sage">Step 01 · Cleanse</span>
+          <h2>CeraVe Hydrating Cleanser</h2>
+          <p>Non-stripping daily wash with ceramides that removes buildup without drying out stressed skin.</p>
+        </div>
+      </div>
+      <div class="card-footer">
+        <span class="best-for">Best for: <strong>Morning &amp; dry barrier</strong></span>
+        <span class="cta">Shop on Amazon ↗</span>
+      </div>
+    </a>
+
+    <a class="card" href="https://link.amazon/B0dKHAH03" target="_blank" rel="nofollow sponsored noopener">
+      <div class="card-row">
+        <div class="icon-box icon-terra" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+          </svg>
+        </div>
+        <div class="card-body">
+          <span class="badge badge-terra">Step 02 · Soothe</span>
+          <h2>La Roche-Posay Essential</h2>
+          <p>Calming dermatological care designed to comfort reactive, irritated, or blemish-prone skin.</p>
+        </div>
+      </div>
+      <div class="card-footer">
+        <span class="best-for">Best for: <strong>Redness &amp; flare-ups</strong></span>
+        <span class="cta">Shop on Amazon ↗</span>
+      </div>
+    </a>
+
+    <div class="section-header">
+      <span>Night Reset &amp; Renewal</span>
+    </div>
+
+    <a class="card" href="https://link.amazon/B06pcDLIh" target="_blank" rel="nofollow sponsored noopener">
+      <div class="card-row">
+        <div class="icon-box icon-sage" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+        </div>
+        <div class="card-body">
+          <span class="badge badge-sage">Evening · Stress &amp; Sleep</span>
+          <h2>Magnesium Bis-Glycinate</h2>
+          <p>Gentle, high-absorption magnesium to unwind at night and support deeper, restorative rest.</p>
+        </div>
+      </div>
+      <div class="card-footer">
+        <span class="best-for">Best for: <strong>Night cortisol &amp; sleep</strong></span>
+        <span class="cta">Shop on Amazon ↗</span>
+      </div>
+    </a>
+
+    <a class="card" href="https://link.amazon/B0i7bDbtd" target="_blank" rel="nofollow sponsored noopener">
+      <div class="card-row">
+        <div class="icon-box icon-terra" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 3l1.9 5.8L20 11l-6.1 2.2L12 19l-1.9-5.8L4 11l6.1-2.2L12 3z"/>
+          </svg>
+        </div>
+        <div class="card-body">
+          <span class="badge badge-terra">Night · Texture</span>
+          <h2>CeraVe Gentle Retinol Serum</h2>
+          <p>Beginner-friendly encapsulated retinol that smooths post-blemish marks without harsh irritation.</p>
+        </div>
+      </div>
+      <div class="card-footer">
+        <span class="best-for">Best for: <strong>Uneven texture &amp; marks</strong></span>
+        <span class="cta">Shop on Amazon ↗</span>
+      </div>
+    </a>
+
+    <footer>
+      Follow along on <strong>@linaglows6</strong> &amp; <strong>@glows_lina</strong>
+    </footer>
+  </main>
+</body>
+</html>
